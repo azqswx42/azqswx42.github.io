@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logan Maiga — Développeur web fullstack en alternance</title>
+<meta name="description" content="Portfolio de Logan Maiga, développeur web fullstack à Saint-Étienne et Lyon, disponible en alternance. PHP, Java, JavaScript, React.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&amp;family=DM+Mono:ital,wght@0,300;0,400;1,300&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="debut.js"></script>
+</head>
+<body>
+<a class="skip" href="#hero">Aller au contenu</a>
+
+<div class="cursor" aria-hidden="true"><div class="cursor-ring"></div><div class="cursor-dot"></div></div>
+<div class="page-transition" id="page-transition"></div>
+
+<nav aria-label="Sections">
+  <div class="nav-logo">LM<span>.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">Profil</a></li>
+    <li><a href="#skills">Stack</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#timeline">Parcours</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ── HERO ── -->
+<main>
+<section id="hero" tabindex="-1">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Disponible en alternance</div>
+    <h1 class="hero-name">
+      <span class="line1">MAIGA</span>
+      <span class="line2">Logan</span>
+    </h1>
+    <p class="hero-sub">
+      Développeur Web <strong style="color:var(--purple-light)">Fullstack</strong> — Je conçois des interfaces soignées et les API qui les alimentent. Je cherche une alternance à Lyon ou à Saint-Étienne.
+    </p>
+    <div class="hero-ctas">
+      <a href="#projects" class="btn-primary">Voir mes projets</a>
+      <a href="#contact" class="btn-outline">Me contacter</a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">
+    <div class="scroll-arrow"></div>
+    scroll
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="about-grid">
+    <div class="reveal">
+      <p class="section-eyebrow">// À propos</p>
+      <h2 class="section-title">Qui suis-<em>je</em> ?</h2>
+      <div class="about-text">
+        <p>Je développe depuis 4 ans. Je prépare un titre de niveau Bac+2 à la Web Académie by <strong style="color:var(--purple-light)">Epitech</strong>, après une formation front-end tournée vers l'accessibilité. Côté serveur, je pratique PHP, Java et Node.js.</p>
+        <p>Curieux et autodidacte, je produis du code aussi bien côté client que serveur. Mon objectif : intégrer une équipe dynamique en alternance pour monter en compétences sur des projets concrets.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card"><div class="stat-num">4 ans</div><div class="stat-label">De pratique du développement</div></div>
+        <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">Formations en développement</div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="about-card">
+        <div class="profile-ring">LM</div>
+        <div class="about-name-card">MAIGA Logan</div>
+        <div class="about-role-card">Développeur Web Fullstack</div>
+        <div class="about-info-row"><span class="about-info-label">Localisation</span><span>Saint-Étienne et Lyon</span></div>
+        <div class="about-info-row"><span class="about-info-label">Formation</span><span>Web Académie by Epitech, Bac+2 (RNCP niveau 5), en cours</span></div>
+        <div class="about-info-row"><span class="about-info-label">Rythme</span><span>3 semaines en entreprise, 1 semaine à l'école</span></div>
+        <div class="about-info-row"><span class="about-info-label">Email</span><a href="mailto:logan.maiga@epitech.eu">logan.maiga@epitech.eu</a></div>
+        <div class="about-info-row"><span class="about-info-label">Anglais</span><span>B1</span></div>
+        <div class="badge-dispo">Disponible en alternance</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section id="skills">
+  <div class="skills-header reveal">
+    <p class="section-eyebrow">// Ma stack</p>
+    <h2 class="section-title">Compétences <em>&amp;</em> outils</h2>
+  </div>
+  <div id="skills-canvas-wrap">
+    <canvas id="skills-canvas" aria-hidden="true"></canvas>
+    <div class="canvas-hint">Faites glisser pour tourner</div>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">Langages</div>
+      <div class="skill-tags-list">
+        <span class="stag">HTML5</span><span class="stag">CSS3</span><span class="stag">JavaScript</span>
+        <span class="stag">PHP</span><span class="stag">SQL</span><span class="stag">Java</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">Frameworks</div>
+      <div class="skill-tags-list">
+        <span class="stag">React</span><span class="stag">Next.js</span><span class="stag">Node.js</span>
+        <span class="stag">Express</span><span class="stag">Laravel</span><span class="stag">Spring Boot</span>
+        <span class="stag">Tailwind</span><span class="stag">Bootstrap</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">Bases de données</div>
+      <div class="skill-tags-list">
+        <span class="stag">MySQL</span><span class="stag">PostgreSQL</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">Outils &amp; pratiques</div>
+      <div class="skill-tags-list">
+        <span class="stag">Git / GitHub</span><span class="stag">Docker</span><span class="stag">Figma</span>
+        <span class="stag">Postman</span><span class="stag">VS Code</span><span class="stag">Linux</span>
+        <span class="stag">API REST</span><span class="stag">MVC</span><span class="stag">WCAG</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ── -->
+<section id="projects">
+  <div class="projects-header reveal">
+    <p class="section-eyebrow">// Réalisations</p>
+    <h2 class="section-title">Mes <em>projets</em></h2>
+  </div>
+  <div class="projects-grid">
+    <article class="project-card reveal">
+      <div class="project-bar"></div>
+      <div class="project-header">
+        <div class="project-num">01 / Full-stack</div>
+        <h3 class="project-name">Connectin2</h3>
+        <p class="project-desc">Réseau professionnel : inscription et connexion, publications, commentaires, mises en relation et messages. API REST en Java, mots de passe hachés et accès protégé par jeton.</p>
+        <p class="project-state">Projet d'école. Je présente le code en entretien.</p>
+      </div>
+      <div class="project-footer">
+        <span class="ptag">Java</span><span class="ptag">Spring Boot</span><span class="ptag">MySQL</span><span class="ptag">API REST</span><span class="ptag">JavaScript</span>
+      </div>
+    </article>
+    <article class="project-card reveal">
+      <div class="project-bar"></div>
+      <div class="project-header">
+        <div class="project-num">02 / Full-stack</div>
+        <h3 class="project-name">MyCinema</h3>
+        <p class="project-desc">Outil de gestion pour un cinéma : ajout, modification et suppression des films et des salles, consultation des séances. API en PHP organisée en modèles et contrôleurs.</p>
+        <p class="project-state">Projet d'école. Je présente le code en entretien.</p>
+      </div>
+      <div class="project-footer">
+        <span class="ptag">PHP</span><span class="ptag">MySQL</span><span class="ptag">MVC</span><span class="ptag">JavaScript</span>
+      </div>
+    </article>
+    <article class="project-card reveal">
+      <div class="project-bar"></div>
+      <div class="project-header">
+        <div class="project-num">03 / Front-end</div>
+        <h3 class="project-name">KLIVIO</h3>
+        <p class="project-desc">Partie front-end d'une application web : intégration d'interfaces adaptées au mobile et attentives à l'accessibilité.</p>
+        <p class="project-state">Code non disponible en ligne.</p>
+      </div>
+      <div class="project-footer">
+        <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Responsive</span><span class="ptag">WCAG</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ── TIMELINE ── -->
+<section id="timeline">
+  <div style="text-align:center" class="reveal">
+    <p class="section-eyebrow">// Étapes</p>
+    <h2 class="section-title">Mon parcours</h2>
+  </div>
+  <div class="timeline-wrap">
+    <div class="timeline-line"></div>
+
+    <div class="tl-item reveal">
+      <div class="tl-content">
+        <div class="tl-date">2025 — En cours</div>
+        <h3 class="tl-title">Web Académie by Epitech</h3>
+        <div class="tl-sub">Développement web fullstack. Titre RNCP de niveau 5 (Bac+2).</div>
+        <span class="tl-tag">Formation</span>
+      </div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-empty"></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-empty"></div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-content">
+        <div class="tl-date">2024 — 2025</div>
+        <h3 class="tl-title">ACCESSIDEV — O'clock</h3>
+        <div class="tl-sub">CCP Front-End Developer. Spécialisation accessibilité web et développement front.</div>
+        <span class="tl-tag">Formation</span>
+      </div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-content">
+        <div class="tl-date">2023 — 2024</div>
+        <h3 class="tl-title">Technicien audio — HH Studio</h3>
+        <div class="tl-sub">Hellheaven Music Studio. Enregistrements, mixage et traitement audio professionnel.</div>
+        <span class="tl-tag">Expérience</span>
+      </div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-empty"></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-empty"></div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-content">
+        <div class="tl-date">2022</div>
+        <h3 class="tl-title">FedEx &amp; AB Home</h3>
+        <div class="tl-sub">Préparateur de commandes et livreur cuisiniste. Rigueur et organisation.</div>
+        <span class="tl-tag">Expérience</span>
+      </div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-content">
+        <div class="tl-date">2020</div>
+        <h3 class="tl-title">Baccalauréat MCV</h3>
+        <div class="tl-sub">Métiers du commerce et de la vente. Bases en relation client et gestion.</div>
+        <span class="tl-tag">Formation</span>
+      </div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-empty"></div>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-empty"></div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-content">
+        <div class="tl-date">2017 — 2021</div>
+        <h3 class="tl-title">Vendeur &amp; Photographe</h3>
+        <div class="tl-sub">Missions chez Adidas, JD Sports, Stand Up, Com'une image. Accueil, conseil, vente et photographie studio.</div>
+        <span class="tl-tag">Expérience</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div style="text-align:center; max-width:600px; margin:0 auto 60px" class="reveal">
+    <p class="section-eyebrow">// Travaillons ensemble</p>
+    <h2 class="section-title">Me <em>contacter</em></h2>
+  </div>
+  <div class="contact-inner">
+    <div class="contact-form reveal">
+      <p class="contact-text">Une alternance à proposer, ou une question sur un projet ? Écrivez-moi directement.</p>
+      <a class="btn-primary" href="mailto:logan.maiga@epitech.eu?subject=Alternance">M'écrire un e-mail</a>
+      <a class="btn-outline" href="https://github.com/azqswx42" rel="noopener">Voir mon GitHub</a>
+    </div>
+    <div class="contact-info reveal">
+      <div class="contact-item-row">
+        <div class="contact-icon" aria-hidden="true">📍</div>
+        <div>
+          <div class="contact-detail-label">Localisation</div>
+          <div class="contact-detail-val">Saint-Étienne et Lyon</div>
+        </div>
+      </div>
+      <div class="contact-item-row">
+        <div class="contact-icon" aria-hidden="true">✉️</div>
+        <div>
+          <div class="contact-detail-label">Email</div>
+          <div class="contact-detail-val"><a href="mailto:logan.maiga@epitech.eu">logan.maiga@epitech.eu</a></div>
+        </div>
+      </div>
+      <div class="contact-item-row">
+        <div class="contact-icon" aria-hidden="true">🎓</div>
+        <div>
+          <div class="contact-detail-label">Formation</div>
+          <div class="contact-detail-val">Web Académie by Epitech, Bac+2</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <span>MAIGA Logan</span>
+  <span>Développeur web fullstack</span>
+</footer>
+
+<!-- THREE.JS AVANT main.js car main.js l'utilise -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous"></script>
+<script src="main.js"></script>
+</body>
+</html>
